@@ -14,6 +14,11 @@ import ServicesPage from "./pages/ServicesPage";
 import ContactPage from "./pages/ContactPage";
 import TreatmentPage from "./pages/TreatmentPage";
 import AboutPage from "./pages/AboutPage";
+import TreatmentDetail from "./components/TreatmentDetail";
+import AboutTreatmentDetail from "./components/AboutTreatmentDetail";
+import PhysioDetails from "./pages/PhysioDetail";
+import ServiceDetails from "./pages/ServiceDetails";
+
 
 import DarkModeIcon from "@mui/icons-material/DarkMode";
 
@@ -58,6 +63,14 @@ export default function App() {
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/Treatment" element={<TreatmentPage />} />
             <Route path="/AboutPage" element={<AboutPage />} />
+                    <Route path="/treatment/:treatmentName" element={<TreatmentDetail />} />
+                    <Route path="/physio-treatment/:treatmentName" element={<AboutTreatmentDetail />} />
+<Route path="/physiotherapy/:slug" element={<PhysioDetails />} />
+<Route path="/service/:id" element={<ServiceDetails />} />
+
+
+
+
           </Routes>
 
           <Footer />

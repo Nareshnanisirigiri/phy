@@ -27,18 +27,18 @@ export default function About() {
           transition={{ duration: 0.6 }}
         >
           <Typography variant="h3" textAlign="center" fontWeight="bold" gutterBottom>
-            About PhysioTattva
+            About Sri Sai Priya Physiotherapy
           </Typography>
 
           <Typography
             variant="h6"
-            textAlign="center"
+            textAlign="justify"
             color="text.secondary"
             sx={{fontSize: "1.1rem", lineHeight: 1.8 , mb: 6, marginLeft:80 , marginTop:15}}
           >
-           At PhysioTattva, we are committed to bring access to quality physio care through ultra-modern clinics and high-skilled practitioners to all. Our world-class therapists keep a strong focus on patient needs and deliver the highest level of care. <br /> <br />
+           At Sri Sai Priya Physiotherapy, we are committed to bring access to quality physio care through ultra-modern clinics and high-skilled practitioners to all. Our world-class therapists keep a strong focus on patient needs and deliver the highest level of care. 
 
-PhysioTattva, a unified brand of two groups, Cadabams group and Brahmbhatt, is an initiative of Cadabams Brahmbhatt healthcare LLP. PhysioTattva is a brand that covers aspects of physical health and rehabilitation services.
+Sri Sai Priya Physiotherapy, a unified brand of two groups, Cadabams group and Brahmbhatt, is an initiative of Cadabams Brahmbhatt healthcare LLP. Sri Sai Priya Physiotherapy is a brand that covers aspects of physical health and rehabilitation services.
 
 
           </Typography>
@@ -77,10 +77,10 @@ PhysioTattva, a unified brand of two groups, Cadabams group and Brahmbhatt, is a
               </Typography>
 
               <Typography sx={{ fontSize: "1.1rem", lineHeight: 1.8 , marginLeft:80, marginTop:20}}>
-                PhysioTattva is a leading physiotherapy and rehabilitation centre committed to restoring
+                Sri Sai Priya Physiotherapy is a leading physiotherapy and rehabilitation centre committed to restoring
                 movement and enhancing quality of life. We deliver evidence-based treatments supported
                 by advanced technology and modern rehabilitation techniques.
-                <br /><br />
+              
                 Our focus is on personalised care, accurate diagnosis, and effective therapy to help
                 patients recover safely and regain confidence in movement.
               </Typography>

@@ -47,7 +47,7 @@
 //                     <Grid item xs={12} md={6}>
 //                         <motion.div initial="hidden" animate="visible" variants={fadeInUp}>
 //                             <Box sx={{ mb: 2, display: 'inline-block', px: 2, py: 1, borderRadius: 8, bgcolor: 'rgba(0,109,119,0.1)', color: 'primary.main', fontWeight: 'bold', fontSize: '0.9rem' }}>
-//                                 👋 Welcome to Physiotattva
+//                                 👋 Welcome to Sri Sai Priya Physiotherapy
 //                             </Box>
 //                             <Typography variant="h1" gutterBottom sx={{ color: 'text.primary', letterSpacing: '-1px' }}>
 //                                 Reclaim Your <br />
@@ -254,7 +254,7 @@ export default function Hero() {
                     fontSize: "0.9rem",
                   }}
                 >
-                  👋 Welcome to PhysioTattva
+                  👋 Welcome to Sri Sai Priya Physiotherapy
                 </Box>
               </motion.div>
 

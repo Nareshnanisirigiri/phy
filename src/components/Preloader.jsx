@@ -63,7 +63,7 @@ const Preloader = () => {
                         transition={{ duration: 0.8, delay: 0.3 }}
                     >
                         <Typography variant="h4" sx={{ fontWeight: 800, color: '#6FAF3A' }}>
-                            Physiotattva
+                            Sri Sai Priya Physiotherapy
                         </Typography>
                     </motion.div>
                 </Box>

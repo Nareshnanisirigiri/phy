@@ -11,6 +11,8 @@ import {
 import { motion } from "framer-motion";
 import FavoriteIcon from "@mui/icons-material/Favorite";
 import VisibilityIcon from "@mui/icons-material/Visibility";
+import { useNavigate } from "react-router-dom";
+
 import Img1 from"../images/WhatsApp Image 2026-01-29 at 08.17.32 (1).jpeg";
 import Img2 from"../images/doctor-2.jpeg";
 import Img3 from"../images/doctor-3.jpeg";
@@ -88,6 +90,8 @@ const doctors = [
 
 /* ---------------- Component ---------------- */
 export default function About() {
+  const navigate = useNavigate();
+
   return (
     <Box sx={{ background: "#f5f9fc", py: 10 }}>
       <Container maxWidth="lg">
@@ -100,7 +104,7 @@ export default function About() {
           viewport={{ once: true }}
         >
           <Typography variant="h3" textAlign="center" fontWeight="bold">
-            About PhysioTattva
+            About Sri Sai Priya Physiotherapy
           </Typography>
           <Typography
             textAlign="center"
@@ -143,7 +147,7 @@ export default function About() {
                 Who We Are
               </Typography>
               <Typography sx={{ lineHeight: 1.9 }}>
-                PhysioTattva is a multidisciplinary physiotherapy clinic offering
+                Sri Sai Priya Physiotherapy is a multidisciplinary physiotherapy clinic offering
                 personalized rehabilitation programs. We believe movement is
                 medicine and empower patients to regain mobility and confidence.
               </Typography>
@@ -182,7 +186,11 @@ export default function About() {
                       width: "100%",
                       height: 200,
                       objectFit: "cover",
+                      cursor: "pointer"
                     }}
+                    onClick={() =>
+    navigate(`/physio-treatment/${t.title.replace(/\s+/g, "-").toLowerCase()}`)
+  }
                   />
                   <CardContent>
                     <Typography variant="h6" fontWeight="bold">

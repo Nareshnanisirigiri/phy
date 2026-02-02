@@ -51,9 +51,9 @@ export default function Footer() {
         <Grid container spacing={4}>
 
           {/* ABOUT */}
-          <Grid item xs={12} md={3}>
+          <Grid item xs={12} md={3} sx={{ml:-10}}>
             <Typography variant="h5" fontWeight="bold" gutterBottom>
-              PhysioTattva
+              Sri Sai Priya Physiotherapy
             </Typography>
             <Typography variant="body2" sx={{ lineHeight: 1.7 }}>
               At Physio Tattva, we are committed to <br />bring access to quality physio care <br /> through ultra-modern clinics and <br />high-skilled practitioners to all.<br /> Our world-class therapists keep <br />a strong focus on patient needs <br />and deliver the highest level of care.
@@ -124,7 +124,7 @@ export default function Footer() {
                 <Box sx={{ display: "flex", alignItems: "center", gap: 1 ,}}>
                   <EmailIcon />
                   <Typography variant="body2">
-                    physiotattva@gmail.com
+                    Sri Sai Priya Physiotherapy@gmail.com
                   </Typography>
                 </Box>
               </motion.div>
@@ -148,7 +148,7 @@ export default function Footer() {
               }}
             >
               <iframe
-                title="PhysioTattva Location"
+                title="Sri Sai Priya Physiotherapy Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.420226487934!2d78.4010451!3d17.4933186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91b0dfbde8f7%3A0x5d42e7a8a2e7f69b!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1700000000000"
                 width="100%"
                 height="100%"
@@ -188,7 +188,7 @@ export default function Footer() {
           }}
         >
           <Typography variant="body2">
-            © {new Date().getFullYear()} PhysioTattva. All Rights Reserved.
+            © {new Date().getFullYear()} Sri Sai Priya Physiotherapy. All Rights Reserved.
           </Typography>
         </Box>
       </Container>
